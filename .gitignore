@@ -38,6 +38,9 @@
 *.log
 *.err
 
+# 本地测试输入（含大写扩展名）
+*.[iI][nN]
+
 # Visual Studio 相关
 *.pdb
 *.ilk
